@@ -5,6 +5,7 @@ import HeroSection from '@/app/components/HeroSection';
 import CoreCapabilitiesSection from '@/app/components/CoreCapabilitiesSection';
 import ServicesSection from '@/app/components/ServicesSection';
 import WhoWeSupportSection from '@/app/components/WhoWeSupportSection';
+import PartnersMarqueeSection from '@/app/components/PartnersMarqueeSection';
 import WhyTaskNeraSection from '@/app/components/WhyTaskNeraSection';
 import HowWeWorkSection from '@/app/components/HowWeWorkSection';
 import GlobalDeliveryAndMetricsSection from '@/app/components/GlobalDeliveryAndMetricsSection';
@@ -38,6 +39,9 @@ export default function HomePage() {
 
         {/* Section 4: Who We Serve (Startups, SMEs, Enterprises, Global, India Entry) */}
         <WhoWeSupportSection />
+
+        {/* Section 5: Companies We Partner With */}
+        <PartnersMarqueeSection />
 
         {/* Section 6: Why TaskNera (8 Core Differentiators) */}
         <WhyTaskNeraSection />
