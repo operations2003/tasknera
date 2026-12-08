@@ -20,12 +20,17 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: '/assets/images/tasknera-icon.png',
+        url: '/assets/images/tasknera-icon.png?v=2',
+        sizes: '180x180',
         type: 'image/png',
       },
+      {
+        url: '/favicon.ico?v=2',
+        sizes: 'any',
+      },
     ],
-    shortcut: '/assets/images/tasknera-icon.png',
-    apple: '/assets/images/tasknera-icon.png',
+    shortcut: '/favicon.ico?v=2',
+    apple: '/apple-icon.png?v=2',
   },
 };
 
