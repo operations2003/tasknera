@@ -52,10 +52,7 @@ function PartnerStripGroup({
   isDuplicate?: boolean;
 }) {
   return (
-    <ul
-      className="flex shrink-0 items-center"
-      aria-hidden={isDuplicate || undefined}
-    >
+    <ul className="flex shrink-0 items-center" aria-hidden={isDuplicate || undefined}>
       {items.map((partner, idx) => (
         <li key={`${partner.name}-${idx}`} className="pr-4 sm:pr-5">
           <div
@@ -96,7 +93,8 @@ export default function PartnersMarqueeSection() {
             </h2>
           </div>
           <p className="text-[13px] text-brand-ink/65 max-w-[42ch]">
-            Supporting talent, technology, and operational delivery across leading enterprises and growth brands.
+            Supporting talent, technology, and operational delivery across leading enterprises and
+            growth brands.
           </p>
         </div>
       </div>
